@@ -1,0 +1,32 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Learn Spring Boot",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 2,
+    "title": "Finish Java Collections Article",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 3,
+    "title": "Deploy Portfolio Website",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 4,
+    "title": "Practice GraphQL",
+    "completed": true
+  },
+  {
+    "userId": 5,
+    "id": 5,
+    "title": "Review Pull Request",
+    "completed": false
+  }
+]
